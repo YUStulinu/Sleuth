@@ -381,3 +381,7 @@ results/        measured results (summary.json, bugs.md, plots)
 ## License
 
 MIT
+
+---
+
+[Commit history](https://github.com/YUStulinu/Sleuth/commits/main/) · [Contributors](https://github.com/YUStulinu/Sleuth/graphs/contributors)
